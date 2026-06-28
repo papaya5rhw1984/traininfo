@@ -1,0 +1,1 @@
+{"company":"G","date":"2026-06-23","name":"기차 나우","version":"v1.0","desc":"역 선택→열차 도착·운행정보(KTX/ITX/무궁화). data.go.kr 무료 공공키(BuildConfig 주입), throttle 60초 2회·캐시·키 없으면 예시 데이터. 위치권한·개인정보 0, INTERNET만. 다크 테마.","score":88}
